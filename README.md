@@ -28,7 +28,7 @@
   <img src="./assets/section-about.svg" width="100%" alt="01 — Giới thiệu">
 </picture>
 
-Mình là **Shinn Moeji**, người đứng sau kênh **Moe Shinn**: một PNGtuber Việt Nam dùng **Ezy Tuber**, làm nội dung game, trò chuyện, reaction và livestream trên YouTube.
+Mình là **Shinn Koe**, người đứng sau kênh **Moe Shinn**: một PNGtuber Việt Nam dùng **Ezy Tuber**, làm nội dung game, trò chuyện, reaction và livestream trên YouTube.
 
 Ngoài streaming, mình thích mày mò làm tool và plugin nhỏ, đặc biệt là những thứ chạy ổn trên máy yếu. 💻
 
